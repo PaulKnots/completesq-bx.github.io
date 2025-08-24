@@ -1,0 +1,5 @@
+{
+  "name": "Completing the Square Interactive Demo",
+  "description": "An interactive web application that visually demonstrates the algebraic concept of 'completing the square' using rectangles. Users can input coefficients of a quadratic equation and see a step-by-step visualization of how the square is completed.",
+  "requestFramePermissions": []
+}
